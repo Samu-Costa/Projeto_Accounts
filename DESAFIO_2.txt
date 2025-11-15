@@ -1,0 +1,44 @@
+1- Uma API ou "Application Programming Interface" é como o nome já diz uma interface que permite que diferentes aplicações se comuniquem entre si por meio de troca de dados, arquivos, etc. As APIs geralmente possuem um conjunto de regras e protocolos para que seja eficiente e funcione corretamente, nesse sentido temos um tipo de API amplamente utilizado nos dias atuais que são as APIs REST e RESTful. REST "Representational State Transfer" na verdade é um estilo arquitetural para a construção de APIs baseadas geralmente em comunicação pelo protocolo HTTP "Hipertext Transfer Protocol" e arquivos JSON, dessa forma API REST é uma API que segue as diretrizes do estilo arquitetural REST, isso não significa que elas seguem a risca todas as diretrizes, por sua vez as APIs RESTful são APIs que seguem todas as diretrizes do estilo REST.
+
+ 
+2- API REST - Como dito acima as APIs REST seguem o estilo arquitetural REST e por conta disso tiveram um crescimento muito elevado no seu uso principalmente nas aplicações Web. 
+  - Vantagens:
+	- Amplamente utilizada nos dias atuais	
+	- São flexíveis permitindo construir diversos tipos de aplicações
+	- Mais simples de desenvolver se comparado a outros tipos de API
+	- Trata-se de um estilo muito escalável e eficiente
+  
+  - Desvantagens:
+ 	- A ausência de padrões mais rigorosos ou seja o excesso de flexibilidade pode levar a problemas de operabilidade.
+	- Se mal projetada pode causar problemas como Over-fetching ("O cliente recebe mais dados do que precisa") ou Under-fetching ("A API não fornece dados suficientes para uma operação e assim o cliente precisa realizar novas requisições") impactando no desempenho da aplicação.
+
+
+APIs GraphQL - Linguagem de consulta criada pelo Facebook com a capacidade de solicitar e receber apenas dados especifícos.
+
+  - Vantagens:
+	- Tipagem forte facilitando a validação e o manuseio dos dados.
+	- Eficiência, já que permite que os clientes busquem apenas os dados necessários.
+	- Possui apenas um Endpoint, podendo assim reduzir a quantidade de requisições no geral.
+
+  - Desvantagens:
+ 	- Curva de aprendizado mais alta quando comparado a API REST
+	- Pode não ser a melhor arquitetura para projetos menores
+
+SOAP -  Protocolo de mensagens baseado em XML sendo um dos primeiros protocolos de serviço web e ainda amplamente utilizado nos dias atuais.
+
+  - Vantagens:
+	- Protocolo bem estabelecido e padronizado
+	- Segurança uma vez que o SOAP oferece suporte a diversos padrões de segurança.
+
+  -Desvantagens:
+	- Desempenho, o SOAP pode ser mais lento quando comparados a outros modelos de API
+	- Complexidade, a implementação desse protocolo pode ser mais complexa que as demais exigindo conhecimento profundo e especializado para a sua construção.
+
+
+3- Os verbos HTTP são os comandos (Métodos) que definem a ação que será realizada em uma aplicação web, temos como principais:
+
+GET - Esse verbo é responsável por solicitar dados/recursos de um Servidor Web ou Banco de Dados.
+POST- Esse verbo é responsável pela ação de enviar dados para que sejam criados no Servidor/Banco de Dados.
+PUT - Esse verbo é responsável por atualizar todos os dados de um recurso existente no servidor/banco de dados.
+PATCH - É responsável por atualizar parcialmente um recurso que está presente no servidor/banco de dados.
+DELETE - É responsável por deletar um recurso que está presente no servidor/banco de dados.
